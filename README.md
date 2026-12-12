@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Yash Goel — AI engineer, shipping products end to end" width="100%"/>
+  <img src="assets/header.svg" alt="Yash Goel — engineer by day, solo founder by night" width="100%"/>
 </p>
 
 <p align="center">
-  <b>Software Engineer, AI @ Microsoft</b> · <b>IIT Kanpur</b> · <b>Solo founder building with AI</b>
+  <b>Engineer @ Microsoft</b> · <b>IIT Kanpur</b> · <b>Solo founder</b>
   <br/>
-  I take products from idea to live, and use AI at every step: code, content, growth and operations.
+  Engineer by day, solo founder by night. I build AI tools for India's online sellers and share the SEO, automations and numbers on X.
 </p>
 
 <p align="center">
-  <a href="https://meeship.in"><b>meeship.in</b></a> ·
+  <a href="https://x.com/iyashgoel"><b>X @iyashgoel</b></a> ·
   <a href="https://linkedin.com/in/iyashgoel"><b>LinkedIn</b></a> ·
   <a href="mailto:ygoel72@gmail.com"><b>Email</b></a>
 </p>
@@ -20,11 +20,16 @@
 
 ## 🛠️ What I'm building
 
-**[MeeShip](https://meeship.in)** is an AI platform for Indian e-commerce sellers on Meesho. It regenerates product photos so sellers pay less shipping, and it offers free tools for the rest of a seller's day (label crop, profit math, image resizing). Real users, real payments, and I run all of it: product, backend, frontend, growth and support.
+I build and run each of these alone: product, code, design, growth and support.
 
-**MeeShip Studio** ([meeship.in/studio](https://meeship.in/studio)) is a second product on the same engine. Sellers upload a product photo and get studio-quality scenes and marketplace-ready sizes, with credits, quality checks and automatic refunds when a job fails.
-
-**[chandataare.com](https://chandataare.com)** is another site I run, with its own analytics and tracking.
+| Product | What it does |
+|---|---|
+| **[TryOnLink](https://tryonlink.com)** · *current focus* | Virtual try-on for Instagram clothing sellers. A shopper comments on a post, gets a DM link that shows the outfit on them, and orders on WhatsApp. In invite-only beta. |
+| **[MeeShip](https://meeship.in)** | AI product photos that put Meesho listings in a lower shipping slab, plus free seller tools (label crop, profit calculator, image resizer). **20K+ signed-up users**, real payments. |
+| **[MeeShip Studio](https://studio.meeship.in)** | One phone photo of jewellery becomes a studio-style catalogue shoot for Meesho, Amazon, Flipkart and Instagram. |
+| **[AI Vastra](https://aivastra.meeship.in)** | A flat-lay photo of a saree, kurti or lehenga becomes an AI model catalogue photo. No studio or photographer. |
+| **[PracticeCCAT](https://practiceccat.com)** | CCAT prep for US job seekers: 20 full-length mocks, 3,000+ original questions and weak-area diagnosis. |
+| **[Chanda Taare](https://chandataare.com)** | Personalised hardcover storybooks where a child's name and photo make them the hero of the story. |
 
 ## 🤖 Workflows I've automated with AI
 
@@ -44,16 +49,16 @@ I treat growth as an engineering problem. I built an **inbound funnel** of free 
 ## 🧾 Proof of work
 
 ### How search traffic grew
-I started with a site that barely showed up on Google. I fixed the technical basics first: a proper sitemap, structured data (JSON-LD), noindex on pages that shouldn't rank, soft-404 and redirect clean-ups, and faster images. Then I built the inbound funnel: free tools and guides for sellers (label crop, profit calculator, image resizing) that answer what people actually search for. Every week I review Search Console and GA4, rewrite titles on pages that rank but don't get clicked, and ship the next page based on real query data. No paid ads.
+**MeeShip: 47.7K Google clicks and 496K impressions from May to Oct 2026, with $0 on ads.** I started with a site that barely showed up on Google. I fixed the technical basics first: a proper sitemap, structured data (JSON-LD), noindex on pages that shouldn't rank, soft-404 and redirect clean-ups, and faster images. Then I built the inbound funnel: free tools and guides for sellers (label crop, profit calculator, image resizing) that answer what people actually search for. Every week I review Search Console and GA4, rewrite titles on pages that rank but don't get clicked, and ship the next page based on real query data. No paid ads.
 
 <p align="center">
   <img src="assets/meeship-search-console.png" alt="Google Search Console performance for meeship.in, May to October 2026: clicks and impressions growing from near zero" width="100%"/>
   <br/>
-  <sub><b>Google Search Console, May to Oct 2026.</b> From near zero to steady organic clicks and impressions, with the weekly review loop steering what ships next.</sub>
+  <sub><b>Google Search Console, May to Oct 2026.</b> 47.7K clicks and 496K impressions, from near zero, with the weekly review loop steering what ships next.</sub>
 </p>
 
 ### From visitors to real users
-Traffic only matters if people sign up and come back. Free tools bring sellers in, the photo product converts them, and I watch the whole path in GA4 and the backend logs. When logs showed a large share of sign-ins failing, I traced it to a bug in the login flow, shipped the fix, and failed sign-ins dropped from about 15% to about 2%. I also A/B tested a new wait screen for the image generator and refund failed jobs automatically, so a bad run doesn't cost a seller a credit.
+Traffic only matters if people sign up and come back. MeeShip has **20K+ signed-up users**. Free tools bring sellers in, the photo product converts them, and I watch the whole path in GA4 and the backend logs. When logs showed a large share of sign-ins failing, I traced it to a bug in the login flow, shipped the fix, and failed sign-ins dropped from about 15% to about 2%. I also A/B tested a new wait screen for the image generator and refund failed jobs automatically, so a bad run doesn't cost a seller a credit.
 
 <p align="center">
   <img src="assets/meeship-users.png" alt="MeeShip auth dashboard showing monthly active users and total signed-up users" width="55%"/>
@@ -67,7 +72,7 @@ Traffic only matters if people sign up and come back. Free tools bring sellers i
 
 ## 💼 Day job
 
-At **Microsoft's IC3 AI Engineering team** I build AI systems for engineers: agents that fix broken pipelines, retrieval (RAG) over internal knowledge, an MCP server and a dead-code platform.
+By day I'm an engineer at **Microsoft**, building AI agents, retrieval (RAG) and MCP tooling. The products above are what I build at night and on weekends.
 
 ## 🧰 Stack
 
@@ -89,4 +94,4 @@ At **Microsoft's IC3 AI Engineering team** I build AI systems for engineers: age
 
 I started in blockchain and smart contract security: a research internship at Nethermind, the National Blockchain Project and [GameOfBlocks](https://github.com/yashgoel72/GameOfBlocks).
 
-<p align="center"><i>Building in public. Say hi 👋</i></p>
+<p align="center"><i>Building in public on X: <a href="https://x.com/iyashgoel">@iyashgoel</a>. Say hi 👋</i></p>
